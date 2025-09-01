@@ -1,0 +1,21 @@
+[tool.poetry]
+name = "aula15-1-bootcamp-python"
+version = "0.1.0"
+description = ""
+authors = ["Nathan Xavier <nathannery84@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+fastapi = "^0.116.1"
+faker = "^37.6.0"
+pandas = "^2.3.2"
+boto3 = "^1.40.21"
+botocore = "^1.40.21"
+requests = "^2.32.5"
+schedule = "^1.2.2"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
